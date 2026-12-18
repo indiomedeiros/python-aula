@@ -22,8 +22,13 @@
 temperatura = int(input("Digite a temperatura da máquina: "))
 
 while temperatura < 80:
+
     
-    print("monitorando equipamento ", temperatura)
-    temperatura += 5
+    if temperatura >= 80:
+        print("ALERTA: Alta temperatura!")
+    else:
+        print("Temperatura normal")
+        print("monitorando equipamento ", temperatura)
+        temperatura += 5
 
 print("Temperatura elevada!")    
